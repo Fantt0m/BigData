@@ -1,0 +1,13 @@
+<yandex>
+  <users>
+    <admin>
+      <password>admin</password>
+      <networks>
+        <ip>::/0</ip>  <!-- доступ со всех IP -->
+      </networks>
+      <profile>default</profile>
+      <quota>default</quota>
+      <access_management>1</access_management> <!-- позволит управлять другими пользователями -->
+    </admin>
+  </users>
+</yandex>

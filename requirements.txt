@@ -1,0 +1,14 @@
+# Airflow providers (официальные)
+apache-airflow-providers-apache-spark
+apache-airflow-providers-postgres
+
+# Spark
+pyspark
+
+# Databases
+psycopg2-binary          # драйвер Postgres
+clickhouse-connect       # драйвер ClickHouse
+
+# Data utils
+pandas
+pyarrow

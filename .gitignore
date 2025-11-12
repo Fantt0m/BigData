@@ -1,0 +1,28 @@
+# Python
+venv1/
+__pycache__/
+*.pyc
+*.pyo
+venv*/
+.venv/
+# Data
+data/
+
+# Logs
+*.log
+logs/
+
+# Hadoop / HDFS local temp
+hadoop/
+tmp/
+
+# Docker
+*.env
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Optional personal notes
+notes.md
